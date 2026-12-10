@@ -1,7 +1,7 @@
 -- Q1: First 20 transactions
 SELECT * 
 FROM bank_transactions 
-LIMIT 20;
+LIMIT 2;
 
 -- Q2: Only ID, amount and type
 SELECT transaction_id, amount, transaction_type 
