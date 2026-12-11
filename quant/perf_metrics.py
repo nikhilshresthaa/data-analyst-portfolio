@@ -13,8 +13,6 @@ def sharpe(returns):
     return (avg / risk) * (252 ** 0.5)
 
 
-
-
 import yfinance as yf
 price = yf.download("NQ=F", start="2020-01-01", end="2020-12-31")["Close"]["NQ=F"]
 r = daily_returns(price)
