@@ -1,4 +1,4 @@
--- Q5: Label each account High / Medium / Low by total amount
+-- Label each account High / Medium / Low by total amount
 
 WITH labels AS (
 	SELECT account_id, sum(amount::numeric) AS total

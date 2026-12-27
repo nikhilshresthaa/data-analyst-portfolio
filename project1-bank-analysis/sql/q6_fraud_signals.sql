@@ -1,7 +1,4 @@
--- =====================================================
--- Q6: Fraud signals: how many transactions had more than 1 login attempt, by channel and occupation?
--- =====================================================
-
+-- Fraud signals: how many transactions had more than 1 login attempt, by channel and occupation?
 SELECT channel, customer_occupation, count(*) AS total_count,
 	SUM(CASE WHEN login_attempts > 1 THEN 1
 			 ELSE 0

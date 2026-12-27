@@ -1,7 +1,7 @@
--- Q9: Monthly spend, change vs last month, and running total
+-- Q9: How does total amount change from one month to the next?
 WITH monthly AS (
     SELECT DATE_TRUNC('month', transaction_date) AS month,
-           SUM(transaction_amount::numeric)      AS spend
+           SUM(amount::numeric)      AS spend
     FROM bank_transactions
     GROUP BY 1
 )

@@ -1,5 +1,5 @@
 
--- Q4: Total amount by channel, with % of the grand total (cast before summing)
+--Total amount by channel, with % of the grand total (cast before summing)
 SELECT
     channel,
     COUNT(*) AS txn_count,

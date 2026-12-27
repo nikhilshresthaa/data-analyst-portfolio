@@ -1,4 +1,4 @@
-  -- Q10: Accounts inactive for more than 90 days (possible churn)
+--Churn: which accounts had no transactions in the last 90 days of the data?
 WITH last_tx AS (
     SELECT account_id,
            MAX(transaction_date) AS last_date
