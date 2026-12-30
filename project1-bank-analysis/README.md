@@ -57,12 +57,12 @@ Customers aged 18-24 have the highest average transaction ($315.88) and those ag
 
 ## How to Run
 1. Load the CSV into PostgreSQL as table `bank_transactions`.
-2. Run the SQL files in `sql/`.
+2. Run the SQL files in `queries/`.
 3. Open `analysis.ipynb`, set your database connection, and run all cells.
 
 ## Project Structure
 project1-bank-analysis/
 ├── README.md
 ├── analysis.ipynb
-├── sql/
+├── queries/
 └── charts/
