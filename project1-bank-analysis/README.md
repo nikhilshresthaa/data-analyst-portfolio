@@ -1,12 +1,21 @@
-# Bank Customer Analysis (SQL + Python)
+# Bank Monthly MIS & Customer Retention (SQL + Python)
+
+**Stakeholder:** Head of Retail Banking
+**Question:** Which customers are we losing, who are our most valuable customers, and which transactions need review?
 
 ## Problem
 A bank wants to understand how customers use their accounts, who its most
 valuable customers are, which transactions look suspicious, and who may be leaving.
 
 ## Data
-Kaggle bank transactions dataset: 2512 transactions,	2023-01-02 to	2024-01-01.
+Kaggle bank transactions dataset: 2,512 transactions, 2023-01-02 to 2024-01-01.
 Tables: bank_transactions, customers (see schema.md).
+
+## Data cleaning
+- Checked 2,512 transactions across 495 accounts.
+- **PreviousTransactionDate is broken:** in all 2,512 rows it is later than the transaction date itself (2024-11-04). I dropped this column and calculated days between transactions from TransactionDate instead.
+- **January 2024 has only a few days of data**, so I left it out of the monthly trend.
+- Renamed columns to snake_case (e.g. `TransactionAmount` → `amount`) when loading into PostgreSQL.
 
 ## Tools
 PostgreSQL, DBeaver, Python (pandas, matplotlib), GitHub
@@ -48,8 +57,6 @@ The top 10 accounts made only 5.7% of total spending ($42,961 of $747,556). ATM,
 Customers aged 18-24 have the highest average transaction ($315.88) and those aged 60+ are close behind ($312.49). Customers aged 40-59 have the lowest average ($275.83, about 13% lower), but they make the most transactions (819).
 
 ## Limitations
-- January 2024 has only a few days of data, so it was left out of the
-  monthly trend.
 - The dataset has no spending category column, so I analysed by channel,
   age and account instead.
 - The data looks very balanced, which suggests it may be partly synthetic,
@@ -57,12 +64,15 @@ Customers aged 18-24 have the highest average transaction ($315.88) and those ag
 
 ## How to Run
 1. Load the CSV into PostgreSQL as table `bank_transactions`.
-2. Run the SQL files in `queries/`.
+2. Run the SQL files in `sql/`.
 3. Open `analysis.ipynb`, set your database connection, and run all cells.
 
 ## Project Structure
+```
 project1-bank-analysis/
 ├── README.md
+├── schema.md
 ├── analysis.ipynb
-├── queries/
+├── sql/
 └── charts/
+```
