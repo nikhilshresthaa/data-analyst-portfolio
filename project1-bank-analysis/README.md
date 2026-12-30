@@ -31,6 +31,7 @@ PostgreSQL, DBeaver, Python (pandas, matplotlib), GitHub
 8. How do occupations rank by total amount each month?
 9. How does total amount change from one month to the next?
 10. Churn: which accounts had no transactions in the last 90 days of the data?
+11. RFM: which customers are Champions, Loyal, At risk, New or Lost, and how much do they spend?
 
 ## Charts
 
@@ -55,6 +56,17 @@ The top 10 accounts made only 5.7% of total spending ($42,961 of $747,556). ATM,
 
 3. Younger and older customers spend more per transaction than middle-aged customers.
 Customers aged 18-24 have the highest average transaction ($315.88) and those aged 60+ are close behind ($312.49). Customers aged 40-59 have the lowest average ($275.83, about 13% lower), but they make the most transactions (819).
+
+4. One in four customers is at risk, and they hold almost a quarter of all spending.
+Using RFM segments (Q11), 124 customers (25% of customers) are At risk: on average they last transacted 67 days ago, and they hold 24.3% of total spend ($181,539). Another 124 customers are already Lost (about 165 days inactive) and made 18.9% of spend. Champions are only 78 customers (16%) but drive 21.6% of spending, and Loyal customers (135) are the largest group at 32.3%.
+
+| Segment | Customers | Share of spend | Avg days since last transaction |
+|---|---|---|---|
+| Loyal | 135 | 32.3% | 27 |
+| At risk | 124 | 24.3% | 67 |
+| Champions | 78 | 21.6% | 9 |
+| Lost | 124 | 18.9% | 165 |
+| New / Promising | 34 | 2.9% | 23 |
 
 ## Limitations
 - The dataset has no spending category column, so I analysed by channel,
