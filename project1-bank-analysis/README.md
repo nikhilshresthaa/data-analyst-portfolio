@@ -33,6 +33,7 @@ PostgreSQL, DBeaver, Python (pandas, matplotlib), GitHub
 10. Churn: which accounts had no transactions in the last 90 days of the data?
 11. RFM: which customers are Champions, Loyal, At risk, New or Lost, and how much do they spend?
 12. Anomaly flag: which transactions are more than 3 times the customer's own average?
+13. Churn rate: what % of customers left, and how much of total spending did they make?
 
 ## Charts
 
@@ -71,6 +72,9 @@ Using RFM segments (Q11), 124 customers (25% of customers) are At risk: on avera
 
 5. 62 transactions (2.5% of all transactions) need review.
 Each one is more than 3 times the customer's own average transaction (Q12). The most unusual, TX001214 from account AC00170, was $1,192 against that customer's normal of about $247, which is 4.8 times higher. These transactions should be checked by the fraud team before the customer is contacted.
+
+6. About 1 in 4 customers has stopped using the bank.
+132 of 495 customers (26.7%) had no transaction in the last 90 days (Q13). During the year they made $149,085, or 19.9% of all spending. Winning back even half of them would bring back about $75,000 of activity.
 
 ## Limitations
 - The dataset has no spending category column, so I analysed by channel,
