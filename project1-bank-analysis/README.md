@@ -61,9 +61,6 @@ Customers aged 18-24 have the highest average transaction ($315.88) and those ag
 4. One in four customers is at risk, and they hold almost a quarter of all spending.
 Using RFM segments (Q11), 124 customers (25% of customers) are At risk: on average they last transacted 67 days ago, and they hold 24.3% of total spend ($181,539). Another 124 customers are already Lost (about 165 days inactive) and made 18.9% of spend. Champions are only 78 customers (16%) but drive 21.6% of spending, and Loyal customers (135) are the largest group at 32.3%.
 
-5. 62 transactions (2.5%) need review: each is more than 3 times the customer's own average.
-Together they total $66,304 (8.9% of all spending). They come from all channels (ATM 24, Branch 22, Online 16), so this is not a single-channel problem. The biggest, TX001214, was $1,192 against a normal of $247 (4.8 times) and also had 5 login attempts, the strongest fraud signal in the data.
-
 | Segment | Customers | Share of spend | Avg days since last transaction |
 |---|---|---|---|
 | Loyal | 135 | 32.3% | 27 |
@@ -71,6 +68,9 @@ Together they total $66,304 (8.9% of all spending). They come from all channels 
 | Champions | 78 | 21.6% | 9 |
 | Lost | 124 | 18.9% | 165 |
 | New / Promising | 34 | 2.9% | 23 |
+
+5. 62 transactions (2.5% of all transactions) need review.
+Each one is more than 3 times the customer's own average transaction (Q12). The most unusual, TX001214 from account AC00170, was $1,192 against that customer's normal of about $247, which is 4.8 times higher. These transactions should be checked by the fraud team before the customer is contacted.
 
 ## Limitations
 - The dataset has no spending category column, so I analysed by channel,
